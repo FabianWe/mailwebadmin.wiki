@@ -1,6 +1,6 @@
 # License
 
-goauth is distributed under the [MIT License](https://opensource.org/licenses/MIT) license:
+mailwebadmin is distributed under the [MIT License](https://opensource.org/licenses/MIT) license:
 
 The MIT License (MIT)
 
