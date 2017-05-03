@@ -41,7 +41,7 @@ You can also specify environment options to change the config file. This file ge
 
 | Environment Variable | Config File                        |
 |----------------------|------------------------------------|
-| DELETE_DIRS          | delete = true | false              |
+| DELETE_DIRS          | delete = true or false             |
 | ADMIN_USER           | admin_user                         |
 | ADMIN_PASSWORD       | admin_password                     |
 | DB_HOST              | host in [mysql]. Defaults to mysql |
