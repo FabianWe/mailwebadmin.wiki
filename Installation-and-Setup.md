@@ -72,3 +72,15 @@ Example: Append the following to the previous example:
 session_lifespan = "2d"
 invalid_keys = "10h"
 ```
+
+## Starting the Service
+After installation in your go binary directory you should find an executable called `mailwebadmin` . You can start this executable to run the webserver. You should pass your config directory to the program with the option `-config`, e.g.
+
+```sh
+mailwebadmin -config "/mail-config"
+```
+
+You can also pass the option `api-only`, in this case only the api gets started, not the webinterface (there should be not many use cases for this...). You can use `mailwebadmin -help` for more details.
+
+## Add an Admin via Commandline
+You can use the executable `mailwebadminuser` to add a new admin user without the webinterface (for example if you've somehow forgotten your admin password). Use `./mailwebadminuser -help` for more information.
