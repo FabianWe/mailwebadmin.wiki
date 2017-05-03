@@ -22,6 +22,8 @@ This file will create the database and the tables required for storing the mail 
 You have to create a directory containing all configuration stuff. By default the program will use the directory `config` in the current directory. However you can specify a different path for that.
 
 The config file is a simple collection of name value pairs. The following options are allowed on the global level:
+
+
 | Variable Name | Explanation | Example | Default |
 |----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|--------------------|
 | port | The port to run on | port = 8080 | 80 |
