@@ -21,7 +21,8 @@ This file will create the database and the tables required for storing the mail 
 ## Config File
 You have to create a directory containing all configuration stuff. By default the program will use the directory `config` in the current directory. However you can specify a different path for that.
 
-The config file is a simple collection of name value pairs. The following options are allowed on the global level:
+The config file is a simple collection of name value pairs. It must be called `mailconf` and must be created inside your configuration directory.
+The following options are allowed on the global level:
 
 
 | Variable Name | Explanation | Example | Default |
@@ -55,4 +56,19 @@ Example: Append the following to the previous example:
 [mysql]
 user = "my-user"
 password = "secret-db-password"
+```
+
+Furthermore there are two timers you can change. Add a section `[timers]` to the configuration file.
+
+The following options are allowed:
+
+| Variable Name    | Explanation                                                                                                                                                                                                                                               | Example                 | Default            |
+|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|--------------------|
+| session_lifespan | The lifespan of a login session. When the user logs in via the webinterface the login is considered valid a certain amount of time. In the example this time is set to 1 day. The format must be that of Gos ParseDuration function.                      | session_lifespan = "1d" | 168 hours = 1 week |
+| invalid_keys     | There runs a daemon that removes invalid entries from the database (in order to save some space). This daemon is executed in an interval defined by this variable. In the example this interval is set to 12 hours. Again it must be a valid Go duration. | invalid_keys = "12h"    | 1 day              |
+
+Example: Append the following to the previous example:
+```
+session_lifespan = "2d"
+invalid_keys = "10h"
 ```
