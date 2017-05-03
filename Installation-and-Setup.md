@@ -39,3 +39,20 @@ port = 8080
 admin_user = "admin"
 admin_password = "my-very-secure-pw"
 ```
+
+Add a section `[mysql]` to the file to configure the database. The following options are allowed:
+
+| Variable Name | Explanation                                                                                         | Example                     | Default                                              |
+|---------------|-----------------------------------------------------------------------------------------------------|-----------------------------|------------------------------------------------------|
+| user          | Name of the database user.                                                                          | user = "my-db-user"         | "root"                                               |
+| password      | Password of the user. If not set no password will be used during authentication.                    | password = "my-db-password" | ""                                                   |
+| dbname        | Name of the database to use.                                                                        | dbname = "mymailserver"     | "mailserver"                                         |
+| host          | Name of the database host. Defaults to "localhost" when installed locally and to "mysql" in docker. | host = "mysql"              | "localhost" in local installation, "mysql" in docker |
+| port          | Port of the database.                                                                               | port = 2222                 | 3306                                                 |
+
+Example: Append the following to the previous example:
+```
+[mysql]
+user = "my-user"
+password = "secret-db-password"
+```
